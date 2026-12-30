@@ -1,2 +1,13 @@
-# Created by venv; see https://docs.python.org/3/library/venv.html
-*
+# Local interpreter artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+pyvenv.cfg
+.env
+.env.*
+!.env.example
+*.sqlite3
+media/
+staticfiles/
+.DS_Store
