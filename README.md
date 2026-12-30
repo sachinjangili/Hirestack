@@ -1,3 +1,21 @@
+# HireStack — Django job portal (incomplete repository)
+
+> Current status: this repository contains Django configuration and implementation notes, but the application files referenced below (including the `portal` app, templates, migrations and `manage.py`) are missing from the current GitHub checkout. It is not currently a reproducible runnable project. Restore the complete source before presenting it as a working demo.
+
+The intended application is a role-based job portal for candidates and recruiters, with Django, Django REST Framework and SQLite configuration. Existing implementation notes are preserved below as historical project documentation, not verified shipped features.
+
+## What is needed to make the repository runnable
+
+1. Restore the original Django project root and `portal/` application.
+2. Include `manage.py`, templates, migrations and a dependency manifest.
+3. Move the Django secret to environment configuration and review production settings.
+4. Correct the repository-level ignore rules; do not commit bytecode or virtual environments.
+5. Run migrations, start the server and verify the documented workflows and tests.
+
+---
+
+## Existing implementation notes
+
 # HireStack - Complete Implementation Summary
 
 ## 📋 What Was Done
@@ -488,4 +506,5 @@ Your HireStack is now fully functional with:
 Ready to launch! 🚀
 
 For questions or issues, refer to the documentation files or Django documentation.
+
 
